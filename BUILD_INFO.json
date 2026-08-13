@@ -1,0 +1,8 @@
+{
+  "component": "report_performanceintel",
+  "version": "1.1.19",
+  "numeric_version": "2026042000119",
+  "build_timestamp": "2026-04-20T00:00:00.000Z",
+  "folder": "report_performanceintel",
+  "verification": "debugging_replaced_with_error_log_no_html_to_page"
+}
